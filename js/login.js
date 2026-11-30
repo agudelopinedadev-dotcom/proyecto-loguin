@@ -20,7 +20,7 @@ form.addEventListener("submit", function (e) {
             JSON.stringify(usuarioEncontrado)
         );
 
-        window.location.href = "../html/inicio.html";
+        window.location.href = "./html/inicio.html";
 
     } else {
 
